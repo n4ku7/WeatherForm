@@ -1,0 +1,18 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0b1720;
+  background-color: #f6f8fa;
+}
+
+  a { font-weight: 500; color: #3b6ef6; text-decoration: none }
+  a:hover { color: #274ed6 }
+
+  body { margin: 0; min-width: 320px; }
+
+  button { font-family: inherit }
+
+  @media (prefers-color-scheme: dark) {
+      :root { color: #e6eef8; background-color: #121216 }
+  }
